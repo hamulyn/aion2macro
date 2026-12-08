@@ -24,7 +24,6 @@ Version 1.4.0 · Windows 10/11 · Single executable (`Aion2Macro.exe`), nothing 
 14. [Troubleshooting](#14-troubleshooting)
 15. [Known limitations](#15-known-limitations)
 16. [File reference](#16-file-reference)
-17. [Test status](#17-test-status)
 
 ---
 
@@ -365,11 +364,3 @@ Every window of the program has its own taskbar button while it is open. When al
 | `%APPDATA%\Aion2Macro\aion2_config.ini.bak` | Previous version of the configuration |
 | `%APPDATA%\Aion2Macro\Profiles\*.ini` | Saved profiles |
 | `%APPDATA%\Aion2Macro\aion2_error.log` | Error log |
-
----
-
-## 17. Test status
-
-Verified under Wine with a simulated screen-reading library: configuration loading and migration, per-class presets, macro selection, Hold and Toggle loops, stop conditions, all configuration windows, the automatic game search, the overlay under stress, the error log and the settings backup.
-
-**Not verified on a real Windows PC with the game:** real screen detection, physical key capture, and how the game client reacts to the keys. Test in a safe place first, and report anything that does not behave as described here.
