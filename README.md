@@ -3,6 +3,7 @@
 A Windows macro tool for **Aion 2** with screen-based class and skill preset detection, an in-game status overlay, and light and dark themes.
 
 > [!WARNING]
+> ## Created for Unpacked NCG Client. Never use this on Vanilla.
 > **Use at your own risk. NCSOFT prohibits macro programs in Aion 2 and has been banning accounts.** Using this tool can get your account suspended permanently, whether the game is focused or not. This project has no feature to hide itself from anti-cheat, and none will be added. It is not affiliated with or endorsed by NCSOFT.
 
 ## Contents
